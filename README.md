@@ -49,7 +49,3 @@ The pipeline runs sequentially through data loading, preprocessing (z-score norm
 2. **(A+B) vs D** — primary result: healthy vs interictal epileptogenic zone
 3. **A vs D vs E** — three-class diagnostic spectrum
 4. **C vs D** — interictal contralateral vs interictal epileptogenic zone (hardest task)
-
-## Limitations
-
-This is an illustrative case study, not a validated clinical tool. The dataset has no subject IDs, so no subject-level generalisation claims are made.
